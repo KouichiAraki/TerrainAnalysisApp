@@ -9,7 +9,7 @@ class TerrainAnalysisGui:
     '''
     def __init__(self, root):
         self.root = root
-        self.root.title("地形解析")
+        self.root.title("地形解析")                 # ウィンドウタイトル
         self.exe_path = "./TerrainAnalysis.exe"    # 地形解析プログラムのパス
         self.calc_mode_var = tk.StringVar(value="slope")  # 実行する地形解析
 
