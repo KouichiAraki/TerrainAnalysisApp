@@ -1,0 +1,11 @@
+dist/
+build/
+TerrainAnalysis/.vs/
+TerrainAnalysis/x64/
+TerrainAnalysis/TerrainAnalysis/
+TerrainAnalysis/TerrainAnalysis.vcxproj.user
+
+TerrainAnlysis.exe.spec
+main.spec
+proj.db
+splash.png
