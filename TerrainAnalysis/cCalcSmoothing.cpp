@@ -1,3 +1,13 @@
+/*
+ * @file    cCalcSmoothing.cpp
+ * @brief   デジタル標高モデルを平滑化するプログラム
+ *
+ * @author  荒木　光一 (Kouichi Araki)
+ * @date    2026/07/01
+ *
+ * @copyright Copyright (c) 2026 五大開発株式会社. All rights reserved.
+ * @license   This project is licensed under the MIT License.
+ */
 #include "cCalcSmoothing.h"
 
 // コンストラクタとデストラクタ
